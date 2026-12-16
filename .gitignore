@@ -1,0 +1,68 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.kotlin/
+
+# Inno Setup output & executables
+/installer_output/
+*.exe
+
+# Android release signing secrets & local machine config
+/android/key.properties
+*.jks
+*.keystore
+android/local.properties
+android/.gradle/
+
+# Sensitive production employee database (contains real personal data).
+# Provide it locally; it is intentionally NOT committed to the repository.
+assets/database/salary_system.db
+assets/database/*.db
+assets/database/*.db-*
+
+# Internal documentation and PII-bearing regression fixtures (kept local only)
+/docs/
+/test/calculation_engine_test.dart
+/test/sheet_case_*_test.dart
